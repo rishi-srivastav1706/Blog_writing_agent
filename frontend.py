@@ -132,7 +132,7 @@ if prompt:
         database.add_message(
             thread_id,
             "assistant",
-            f"# {result['title']}\n\n{result['markdown']}"
+            result['markdown']
         )
 
         if len(database.get_messages(thread_id)) == 2:
