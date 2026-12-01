@@ -1,0 +1,7 @@
+langchain-groq
+langchain-tavily
+google-genai
+python-dotenv
+langgraph
+langchain-core
+pydantic
