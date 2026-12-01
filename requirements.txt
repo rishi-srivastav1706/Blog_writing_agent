@@ -1,7 +1,12 @@
+
+streamlit
 langchain-groq
 langchain-tavily
 google-genai
 python-dotenv
 langgraph
+langgraph-checkpoint-sqlite
 langchain-core
 pydantic
+pypdf
+python-docx
